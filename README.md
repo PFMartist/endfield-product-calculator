@@ -5,7 +5,7 @@
 
 ## 🤝 鸣谢 / Credits
 
-* 本项目的部分游戏数据（如物品、配方、干员信息等）来源于 [明日方舟：终末地 Wiki (end.wiki)](https://end.wiki/zh-Hans/)，感谢 Wiki 维护团队及所有数据贡献者的辛勤付出！
+* 本项目的部分游戏数据（如物品、配方等）来源于 [明日方舟：终末地 Wiki (end.wiki)](https://end.wiki/zh-Hans/)，感谢 Wiki 维护团队及所有数据贡献者的辛勤付出！
 
 ## ⚠️ 免责声明 / Disclaimer
 
