@@ -1,0 +1,73 @@
+{
+  "name": "endfield-production-planner",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build:web": "tsc -b && vite build",
+    "build": "npm run build:web",
+    "tauri": "tauri",
+    "dev:desktop": "tauri dev",
+    "build:desktop": "tauri build",
+    "pack:win": "tauri build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "sync:data": "node scripts/sync-endwiki-data.mjs"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2.10.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.10.1",
+    "@types/node": "^24.5.2",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.1",
+    "app-builder-bin": "^4.2.0",
+    "app-builder-lib": "^26.8.1",
+    "buffer-from": "^1.1.2",
+    "builder-util": "^26.8.1",
+    "builder-util-runtime": "^9.5.1",
+    "chalk": "^4.1.2",
+    "ci-info": "^4.2.0",
+    "dmg-builder": "^26.8.1",
+    "electron": "^38.3.0",
+    "electron-builder": "^26.0.12",
+    "fs-extra": "^10.1.0",
+    "jsdom": "^24.1.1",
+    "lazy-val": "^1.0.5",
+    "simple-update-notifier": "^2.0.0",
+    "source-map-support": "^0.5.21",
+    "typescript": "^5.6.2",
+    "vite": "^5.4.10",
+    "vitest": "^2.1.4",
+    "yargs": "^17.7.2"
+  },
+  "build": {
+    "appId": "local.endfield.production.planner",
+    "productName": "终末地产线规划器",
+    "asar": true,
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**/*",
+      "dist-electron/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "artifactName": "终末地产线规划器-${version}-portable.${ext}"
+    }
+  }
+}
